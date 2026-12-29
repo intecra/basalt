@@ -1,0 +1,48 @@
+{
+  "submitter": "DEVIAN",
+  "date": "2026-12-29",
+  "commit": "09a63c2896",
+  "engine_version": "0.12.0",
+  "preset": "community-1",
+  "model": "Qwen4-35B-A3B",
+  "gpus": [
+    {
+      "name": "RTX 5070",
+      "vram_gib": 12,
+      "power_w": 250,
+      "pcie": "4.0 x16",
+      "h2d_gbps": 28.4,
+      "sm_mhz": 3022,
+      "mem_mhz": 13801
+    },
+    {
+      "name": "RTX 5070",
+      "vram_gib": 12,
+      "power_w": 250,
+      "pcie": "4.0 x4",
+      "h2d_gbps": 6.5,
+      "sm_mhz": 3030,
+      "mem_mhz": 13801
+    }
+  ],
+  "ram_gib": 64,
+  "cpu": "AMD Ryzen 7 5800X, 8 cores",
+  "ram_gbps": 42.1,
+  "os": "Windows",
+  "quant": "NVFP4",
+  "kv": "int8",
+  "prefill_16k_tps": 8676.4,
+  "prefill_64k_tps": 9840.0,
+  "decode_tps": 482.5,
+  "decode_conv_tps": 292.0,
+  "decode_struct_tps": 638.3,
+  "decode_prose_tps": 243.8,
+  "accept_conv_pct": 59.0,
+  "accept_struct_pct": 93.4,
+  "accept_prose_pct": 50.6,
+  "draft_len_conv": 2.8,
+  "draft_len_struct": 6.9,
+  "draft_len_prose": 2.2,
+  "engine_args": "--gpu 0,1 --gpu-mode peer --max-context 66661 --kv int8",
+  "notes": "ASRock X570, 64GB DDR4-3200 dual channel; peer x16 main + x4; driver 621.01; Basalt v0.12.0."
+}
